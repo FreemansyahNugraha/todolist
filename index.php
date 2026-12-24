@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TodoList Pro</title>
+<title>TodoList</title>
 <script>
   // Terapkan tema sebelum halaman dirender agar tidak berkedip
   (function () {
@@ -76,7 +76,7 @@
 
   <section class="card toolbar">
     <div class="row wrap">
-      <input type="search" id="search" class="grow" placeholder="Cari tugas… (tekan /)">
+      <input type="search" id="search" class="grow" placeholder="Cari tugas">
       <select id="fPriority" aria-label="Filter prioritas">
         <option value="">Semua prioritas</option>
         <option value="high">Tinggi</option>
