@@ -28,7 +28,7 @@
     </div>
     <div class="top-actions">
       <div class="menu">
-        <button class="btn ghost" id="dataBtn" aria-haspopup="true">Data ▾</button>
+        <button class="btn ghost" id="dataBtn" aria-haspopup="true">Data</button>
         <div class="menu-list" id="dataMenu" hidden>
           <button data-act="export-json">Ekspor JSON</button>
           <button data-act="export-csv">Ekspor CSV</button>
